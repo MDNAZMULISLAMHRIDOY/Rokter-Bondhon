@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "957407947742",
+    "project_id": "blood-donner-47fde",
+    "storage_bucket": "blood-donner-47fde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957407947742:android:8175bdf73f546d35b90b4f",
+        "android_client_info": {
+          "package_name": "com.example.loginscreen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1N_ELx_Jvpz5yayfx07qmxS82Y0YsdcU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
