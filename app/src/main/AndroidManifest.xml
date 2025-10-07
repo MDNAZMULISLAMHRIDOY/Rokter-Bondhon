@@ -28,11 +28,9 @@
         <activity
             android:name=".Pharmacy"
             android:exported="false" />
-
         <activity
             android:name=".Hospital"
             android:exported="false" />
-
         <activity
             android:name=".DonnerListActivity"
             android:exported="false" />
@@ -50,10 +48,10 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
     </application>
 
 </manifest>
